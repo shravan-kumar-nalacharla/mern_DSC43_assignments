@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 20px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    position: relative;
+    left: 200px;
+}
+
+.topbar a {
+    margin: 0 5px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+
+}
+
+.topbar .deals {
+    color: red;
+}
+
+nav {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+nav a.active {
+    color: orange;
+    border-bottom: 2px solid orange;
+}
+
+.main {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.form-container {
+    width: 70%;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    position: relative;
+    z-index: 1;
+    left: 200px;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #003366;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.date {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.date input,
+.form-group select {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.date input {
+    position: absolute;
+    width: 150px;
+    left: 600px;
+}
+
+.checkboxes label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.checkboxes input {
+    margin-right: 8px;
+}
+
+.search-button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #f37021;
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.train-image {
+    width: 10000px;
+    position: relative;
+    scale: 1.3;
+    object-fit: cover;
+    left: -180px;
+    top: 80px;
+    transform: scaleX(-1);
+    clip-path: inset(0 0 0 0);
+}
+
+.train-image img {
+    width: 100%;
+    height: auto;
+}
+
+#pnr{
+    width: 150px;
+    height: 40px;
+    position: relative;
+    top: -10px;
+    font-weight: bolder;
+    color: #ccc;
+}
+#vacancy{
+        width: 150px;
+    height: 40px;
+    position: relative;
+    top: -10px;
+    left: 100px;
+    font-weight: bolder;
+    color: #ccc;
+}

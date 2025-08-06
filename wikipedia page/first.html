@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wikipedia</title>
+  <style>
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background-color: #f8f9fa;
+      color: #202122;
+      margin: 0;
+    }
+
+    header {
+      background-color: white;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      margin: 0;
+      color: black;
+    }
+
+    header input[type="text"] {
+      padding: 5px;
+      width: 250px;
+      border: 1px solid #a2a9b1;
+    }
+
+    header button {
+      padding: 5px 10px;
+      margin-left: 5px;
+      border: 1px solid #a2a9b1;
+      background-color: #f8f9fa;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    aside {
+      width: 220px;
+      border: 1px solid #c8ccd1;
+      padding: 10px;
+      background-color: #f8f9fa;
+      margin-right: 30px;
+      height: fit-content;
+    }
+
+    aside h3 {
+      margin-top: 0;
+    }
+
+    aside ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    aside ul li {
+      margin-bottom: 10px;
+    }
+
+    aside ul li a {
+      color: #0645ad;
+      text-decoration: none;
+    }
+
+    aside ul li a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex-grow: 1;
+    }
+
+    main h2, main h3 {
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 5px;
+    }
+
+    .infobox {
+      float: right;
+      width: 250px;
+      border: 1px solid #a2a9b1;
+      background-color: #f8f9fa;
+      padding: 10px;
+      margin: 10px 0 10px 20px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .infobox img {
+      max-width: 80%;
+      height: auto;
+    }
+
+    code {
+      background-color: #f1f1f1;
+      padding: 2px 4px;
+      font-family: monospace;
+      border-radius: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+      border-top: 1px solid #a2a9b1;
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Wikipedia</h1>
+    <div>
+      <input type="text" placeholder="Search Wikipedia" />
+      <button>Search</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside>
+      <h3>Contents</h3>
+      <ul>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#history">History</a></li>
+        <li><a href="#timeline">HTML Version Timeline</a></li>
+        <li><a href="#xhtml">XHTML Versions</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <h2 id="intro">HTML</h2>
+      <p><i>From Wikipedia, the free encyclopedia</i></p>
+      <p><strong>Hypertext Markup Language (HTML)</strong> is the standard markup language for documents designed to
+        be displayed in a web browser. It defines the content and structure of web content. It is often assisted by
+        technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.</p>
+
+      <div class="infobox">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 logo" />
+        <p><strong>Filename extension:</strong><br />.html, .htm</p>
+        <p><strong>Media type:</strong><br />text/html</p>
+      </div>
+
+      <p>Web browsers receive HTML documents from a web server or from local storage and render the documents into
+        multimedia web pages. HTML describes the structure of a web page semantically and originally included cues
+        for its appearance.</p>
+
+      <p>HTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects such as
+        interactive forms may be embedded into the rendered page. HTML provides a means to create structured
+        documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes, and
+        other items. HTML elements are delineated by tags, written using angle brackets. Tags such as
+        <code>&lt;img&gt;</code> and <code>&lt;input&gt;</code> directly introduce content into the page. Other tags
+        such as <code>&lt;p&gt;</code> and <code>&lt;/p&gt;</code> surround and provide information about document
+        text and may include sub-element tags.</p>
+
+      <p>HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and
+        content of web pages. The inclusion of CSS defines the look and layout of content. The World Wide Web
+        Consortium (W3C), former maintainer of the HTML and current maintainer of the CSS standards, has encouraged
+        the use of CSS over explicit presentational HTML since 1997. A form of HTML, known as HTML5, is used to
+        display video and audio, primarily using the <code>&lt;canvas&gt;</code> element, together with JavaScript.
+      </p>
+
+      <h3 id="history">History</h3>
+      <p>In 1980, physicist Tim Berners-Lee, a contractor at CERN, proposed and prototyped ENQUIRE, a system for CERN
+        researchers to use and share documents. In 1989, Berners-Lee wrote a memo proposing an Internet-based
+        hypertext system. Berners-Lee specified HTML and wrote the browser and server software in late 1990. That
+        year, Berners-Lee and CERN data systems engineer Robert Cailliau collaborated on a joint request for
+        funding, but the project was not formally adopted by CERN.</p>
+
+      <p>The first publicly available description of HTML was a document called "HTML Tags", first mentioned on the
+        Internet by Tim Berners-Lee in late 1991. It describes 18 elements comprising the initial, relatively simple
+        design of HTML. Eleven of these elements still exist in HTML 4.</p>
+
+      <p>HTML is a markup language that web browsers use to interpret and compose text, images, and other material
+        into visible or audible web pages. HTML has progressively moved from presentation-based to structure-based
+        with CSS.</p>
+
+      <p>Berners-Lee considered HTML an application of SGML, formally defined by the IETF in 1993 with an SGML
+        Document Type Definition. HTML 2.0 followed in 1995. HTML 3.2 dropped math and adopted Netscape features.
+        HTML 4.0 marked a shift to CSS and deprecated visual tags.</p>
+
+      <h3 id="timeline">HTML Version Timeline</h3>
+      <ul>
+        <li><strong>HTML 2.0</strong> (1995): RFC 1866 + RFCs for upload, tables, image maps, etc.</li>
+        <li><strong>HTML 3.2</strong> (1997): W3C standard; dropped math, adopted Netscape tags.</li>
+        <li><strong>HTML 4.01</strong> (1999): Strict, Transitional, Frameset versions; last errata in 2001.</li>
+        <li><strong>HTML5</strong> (2014): Introduced video, audio, <code>&lt;canvas&gt;</code>,
+          <code>&lt;section&gt;</code>; CSS-driven.</li>
+        <li><strong>HTML 5.1</strong> (2016), <strong>5.2</strong> (2017): Ongoing improvements.</li>
+      </ul>
+
+      <h3 id="xhtml">XHTML Versions</h3>
+      <p>XHTML reformulated HTML 4.01 using XML syntax. XHTML 1.0 was published in 2000, XHTML 1.1 in 2001. XHTML 2.0
+        was drafted but later abandoned in favor of HTML5.</p>
+    </main>
+  </div>
+</body>
+</html>

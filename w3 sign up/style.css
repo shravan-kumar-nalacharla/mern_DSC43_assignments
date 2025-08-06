@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f6f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: white;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 5px;
+}
+
+.login-box p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.register a {
+    color: green;
+    text-decoration: none;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.social-buttons button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.google {
+    background-color: #fff;
+}
+
+.facebook {
+    background-color: #1877f2;
+    color: white;
+}
+
+.github {
+    background-color: black;
+    color: white;
+}
+
+.lock {
+    background-color: #ddd;
+}
+
+.separator {
+    margin: 15px 0;
+    color: #aaa;
+    font-size: 14px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.forgot {
+    font-size: 12px;
+    text-align: left;
+    margin-top: -5px;
+    margin-bottom: 10px;
+    color: #555;
+    text-decoration: none;
+}
+
+.signin-btn {
+    padding: 12px;
+    background-color: #00c853;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
